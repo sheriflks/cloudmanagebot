@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f0f1a"/>
+      <stop offset="100%" style="stop-color:#1a1a2e"/>
+    </linearGradient>
+    <linearGradient id="cloud" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea"/>
+      <stop offset="100%" style="stop-color:#764ba2"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#f093fb"/>
+      <stop offset="100%" style="stop-color:#f5576c"/>
+    </linearGradient>
+  </defs>
+  <!-- Background circle -->
+  <circle cx="256" cy="256" r="256" fill="url(#bg)"/>
+  <!-- Outer ring -->
+  <circle cx="256" cy="256" r="230" fill="none" stroke="#667eea" stroke-width="2" opacity="0.3"/>
+  <!-- Cloud shape -->
+  <path d="M 160 300 
+    Q 120 300 120 270 
+    Q 120 240 150 235 
+    Q 145 200 175 185 
+    Q 205 170 235 185 
+    Q 250 160 280 160 
+    Q 320 160 335 190 
+    Q 370 185 385 210 
+    Q 400 235 385 260 
+    Q 400 280 385 300 
+    Z" 
+    fill="url(#cloud)" opacity="0.9"/>
+  <!-- Terminal cursor on cloud -->
+  <rect x="200" y="230" width="120" height="45" rx="6" fill="#0f0f1a" opacity="0.8"/>
+  <text x="212" y="258" font-family="monospace" font-size="18" fill="#4ade80">$ _</text>
+  <!-- Connection dots -->
+  <circle cx="170" cy="370" r="8" fill="#f093fb" opacity="0.8"/>
+  <circle cx="256" cy="390" r="8" fill="#667eea" opacity="0.8"/>
+  <circle cx="342" cy="370" r="8" fill="#4ade80" opacity="0.8"/>
+  <!-- Lines from cloud to dots -->
+  <line x1="200" y1="300" x2="170" y2="362" stroke="#f093fb" stroke-width="1.5" opacity="0.4"/>
+  <line x1="256" y1="300" x2="256" y2="382" stroke="#667eea" stroke-width="1.5" opacity="0.4"/>
+  <line x1="310" y1="300" x2="342" y2="362" stroke="#4ade80" stroke-width="1.5" opacity="0.4"/>
+  <!-- Small provider icons as dots -->
+  <circle cx="140" cy="400" r="5" fill="#ff9500" opacity="0.6"/>
+  <circle cx="200" cy="410" r="5" fill="#0061ff" opacity="0.6"/>
+  <circle cx="312" cy="410" r="5" fill="#00c7b7" opacity="0.6"/>
+  <circle cx="372" cy="400" r="5" fill="#e34f26" opacity="0.6"/>
+  <!-- Text -->
+  <text x="256" y="450" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="28" fill="white" letter-spacing="3">CLOUD MGR</text>
+</svg>

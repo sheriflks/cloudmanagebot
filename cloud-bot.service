@@ -1,0 +1,18 @@
+[Unit]
+Description=Multi-Cloud Manager Telegram Bot
+After=network.target docker.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/root/cloud-manager-bot
+EnvironmentFile=/root/cloud-manager-bot/.env
+ExecStart=/usr/bin/docker compose up --build
+ExecStop=/usr/bin/docker compose down
+Restart=always
+RestartSec=10
+StartLimitIntervalSec=60
+StartLimitBurst=5
+
+[Install]
+WantedBy=multi-user.target
