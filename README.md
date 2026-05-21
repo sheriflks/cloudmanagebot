@@ -123,3 +123,4 @@ python main.py
 - Hanya user yang terdaftar di `ALLOWED_USER_IDS` yang bisa akses bot
 - Credentials disimpan sebagai environment variables, bukan di code
 - Gunakan principle of least privilege untuk IAM/Service Principal
+# cloudmanagebot
